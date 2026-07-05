@@ -1,0 +1,11 @@
+fastapi
+uvicorn
+websockets
+deepgram-sdk
+google-genai
+edge-tts
+pydub
+imageio-ffmpeg
+audioop-lts
+python-dotenv
+twilio
